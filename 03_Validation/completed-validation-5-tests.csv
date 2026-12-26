@@ -1,0 +1,6 @@
+test_id,test_case,expected,observed,pass_fail
+T01,Normal input,Normalization successful,Normalization successful,PASS
+T02,Empty input,Input dataset is empty.,Input dataset is empty.,PASS
+T03,Negative raw count,Negative raw counts detected.,Negative raw counts detected.,PASS
+T04,Zero library size,Library size must be greater than zero.,Library size must be greater than zero.,PASS
+T05,Missing raw count,Missing values detected.,Missing values detected.,PASS
